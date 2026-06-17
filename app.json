@@ -22,7 +22,10 @@
       "package": "com.calotrack.app",
       "adaptiveIcon": {
         "backgroundColor": "#A4D65E"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "bundler": "metro",
@@ -41,6 +44,12 @@
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5fc26beb-5003-4123-a246-2bf13032dcb4"
+      }
     }
   }
 }
