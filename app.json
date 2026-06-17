@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "CaloTrack",
+    "slug": "calotrack",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "calotrack",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.calotrack.app"
+    },
+    "android": {
+      "package": "com.calotrack.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#A4D65E"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CaloTrack uses your photos only to set a local profile avatar."
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
